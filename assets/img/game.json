@@ -1,0 +1,1844 @@
+{"frames": [
+
+{
+	"filename": "game/1/bamboo_1",
+	"frame": {"x":2,"y":2,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/bamboo_2",
+	"frame": {"x":2,"y":162,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/bamboo_3",
+	"frame": {"x":2,"y":322,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/bamboo_4",
+	"frame": {"x":2,"y":482,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/bamboo_5",
+	"frame": {"x":2,"y":642,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/bamboo_6",
+	"frame": {"x":2,"y":802,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/bamboo_7",
+	"frame": {"x":2,"y":962,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/bamboo_8",
+	"frame": {"x":2,"y":1122,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/bamboo_9",
+	"frame": {"x":2,"y":1282,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/characters_1",
+	"frame": {"x":2,"y":1442,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/characters_2",
+	"frame": {"x":2,"y":1602,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/characters_3",
+	"frame": {"x":2,"y":1762,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/characters_4",
+	"frame": {"x":108,"y":2,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/characters_5",
+	"frame": {"x":108,"y":162,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/characters_6",
+	"frame": {"x":108,"y":322,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/characters_7",
+	"frame": {"x":108,"y":482,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/characters_8",
+	"frame": {"x":108,"y":642,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/characters_9",
+	"frame": {"x":108,"y":802,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/circles_1",
+	"frame": {"x":108,"y":962,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/circles_2",
+	"frame": {"x":108,"y":1122,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/circles_3",
+	"frame": {"x":108,"y":1282,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/circles_4",
+	"frame": {"x":108,"y":1442,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/circles_5",
+	"frame": {"x":108,"y":1602,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/circles_6",
+	"frame": {"x":108,"y":1762,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/circles_7",
+	"frame": {"x":214,"y":2,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/circles_8",
+	"frame": {"x":320,"y":2,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/circles_9",
+	"frame": {"x":426,"y":2,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/dragon_green",
+	"frame": {"x":532,"y":2,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/dragon_red",
+	"frame": {"x":638,"y":2,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/dragon_white",
+	"frame": {"x":744,"y":2,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/flowers_bamboo",
+	"frame": {"x":850,"y":2,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/flowers_chrysanthemum",
+	"frame": {"x":956,"y":2,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/flowers_orchid",
+	"frame": {"x":1062,"y":2,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/flowers_plum",
+	"frame": {"x":1168,"y":2,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/seasons_autumn",
+	"frame": {"x":1274,"y":2,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/seasons_spring",
+	"frame": {"x":1380,"y":2,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/seasons_summer",
+	"frame": {"x":1486,"y":2,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/seasons_winter",
+	"frame": {"x":1592,"y":2,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/winds_east",
+	"frame": {"x":1698,"y":2,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/winds_north",
+	"frame": {"x":1804,"y":2,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/winds_south",
+	"frame": {"x":1910,"y":2,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/1/winds_west",
+	"frame": {"x":214,"y":162,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/bamboo_1",
+	"frame": {"x":214,"y":322,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/bamboo_2",
+	"frame": {"x":214,"y":482,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/bamboo_3",
+	"frame": {"x":214,"y":642,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/bamboo_4",
+	"frame": {"x":214,"y":802,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/bamboo_5",
+	"frame": {"x":214,"y":962,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/bamboo_6",
+	"frame": {"x":214,"y":1122,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/bamboo_7",
+	"frame": {"x":214,"y":1282,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/bamboo_8",
+	"frame": {"x":214,"y":1442,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/bamboo_9",
+	"frame": {"x":214,"y":1602,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/characters_1",
+	"frame": {"x":214,"y":1762,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/characters_2",
+	"frame": {"x":320,"y":162,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/characters_3",
+	"frame": {"x":320,"y":322,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/characters_4",
+	"frame": {"x":320,"y":482,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/characters_5",
+	"frame": {"x":320,"y":642,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/characters_6",
+	"frame": {"x":320,"y":802,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/characters_7",
+	"frame": {"x":320,"y":962,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/characters_8",
+	"frame": {"x":320,"y":1122,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/characters_9",
+	"frame": {"x":320,"y":1282,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/circles_1",
+	"frame": {"x":320,"y":1442,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/circles_2",
+	"frame": {"x":320,"y":1602,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/circles_3",
+	"frame": {"x":320,"y":1762,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/circles_4",
+	"frame": {"x":426,"y":162,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/circles_5",
+	"frame": {"x":532,"y":162,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/circles_6",
+	"frame": {"x":638,"y":162,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/circles_7",
+	"frame": {"x":744,"y":162,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/circles_8",
+	"frame": {"x":850,"y":162,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/circles_9",
+	"frame": {"x":956,"y":162,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/dragon_green",
+	"frame": {"x":1062,"y":162,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/dragon_red",
+	"frame": {"x":1168,"y":162,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/dragon_white",
+	"frame": {"x":1274,"y":162,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/flowers_bamboo",
+	"frame": {"x":1380,"y":162,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/flowers_chrysanthemum",
+	"frame": {"x":1486,"y":162,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/flowers_orchid",
+	"frame": {"x":1592,"y":162,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/flowers_plum",
+	"frame": {"x":1698,"y":162,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/seasons_autumn",
+	"frame": {"x":1804,"y":162,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/seasons_spring",
+	"frame": {"x":1910,"y":162,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/seasons_summer",
+	"frame": {"x":426,"y":322,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/seasons_winter",
+	"frame": {"x":426,"y":482,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/winds_east",
+	"frame": {"x":426,"y":642,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/winds_north",
+	"frame": {"x":426,"y":802,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/winds_south",
+	"frame": {"x":426,"y":962,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/2/winds_west",
+	"frame": {"x":426,"y":1122,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/bamboo_1",
+	"frame": {"x":426,"y":1282,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/bamboo_2",
+	"frame": {"x":426,"y":1442,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/bamboo_3",
+	"frame": {"x":426,"y":1602,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/bamboo_4",
+	"frame": {"x":426,"y":1762,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/bamboo_5",
+	"frame": {"x":532,"y":322,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/bamboo_6",
+	"frame": {"x":638,"y":322,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/bamboo_7",
+	"frame": {"x":744,"y":322,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/bamboo_8",
+	"frame": {"x":850,"y":322,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/bamboo_9",
+	"frame": {"x":956,"y":322,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/characters_1",
+	"frame": {"x":1062,"y":322,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/characters_2",
+	"frame": {"x":1168,"y":322,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/characters_3",
+	"frame": {"x":1274,"y":322,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/characters_4",
+	"frame": {"x":1380,"y":322,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/characters_5",
+	"frame": {"x":1486,"y":322,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/characters_6",
+	"frame": {"x":1592,"y":322,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/characters_7",
+	"frame": {"x":1698,"y":322,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/characters_8",
+	"frame": {"x":1804,"y":322,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/characters_9",
+	"frame": {"x":1910,"y":322,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/circles_1",
+	"frame": {"x":532,"y":482,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/circles_2",
+	"frame": {"x":532,"y":642,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/circles_3",
+	"frame": {"x":532,"y":802,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/circles_4",
+	"frame": {"x":532,"y":962,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/circles_5",
+	"frame": {"x":532,"y":1122,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/circles_6",
+	"frame": {"x":532,"y":1282,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/circles_7",
+	"frame": {"x":532,"y":1442,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/circles_8",
+	"frame": {"x":532,"y":1602,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/circles_9",
+	"frame": {"x":532,"y":1762,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/dragon_green",
+	"frame": {"x":638,"y":482,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/dragon_red",
+	"frame": {"x":638,"y":642,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/dragon_white",
+	"frame": {"x":638,"y":802,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/flowers_bamboo",
+	"frame": {"x":638,"y":962,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/flowers_chrysanthemum",
+	"frame": {"x":638,"y":1122,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/flowers_orchid",
+	"frame": {"x":638,"y":1282,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/flowers_plum",
+	"frame": {"x":638,"y":1442,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/seasons_autumn",
+	"frame": {"x":638,"y":1602,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/seasons_spring",
+	"frame": {"x":638,"y":1762,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/seasons_summer",
+	"frame": {"x":744,"y":482,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/seasons_winter",
+	"frame": {"x":850,"y":482,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/winds_east",
+	"frame": {"x":956,"y":482,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/winds_north",
+	"frame": {"x":1062,"y":482,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/winds_south",
+	"frame": {"x":1168,"y":482,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/3/winds_west",
+	"frame": {"x":1274,"y":482,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/bamboo_1",
+	"frame": {"x":1380,"y":482,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/bamboo_2",
+	"frame": {"x":1486,"y":482,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/bamboo_3",
+	"frame": {"x":1592,"y":482,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/bamboo_4",
+	"frame": {"x":1698,"y":482,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/bamboo_5",
+	"frame": {"x":1804,"y":482,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/bamboo_6",
+	"frame": {"x":1910,"y":482,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/bamboo_7",
+	"frame": {"x":744,"y":642,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/bamboo_8",
+	"frame": {"x":744,"y":802,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/bamboo_9",
+	"frame": {"x":744,"y":962,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/characters_1",
+	"frame": {"x":744,"y":1122,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/characters_2",
+	"frame": {"x":744,"y":1282,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/characters_3",
+	"frame": {"x":744,"y":1442,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/characters_4",
+	"frame": {"x":744,"y":1602,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/characters_5",
+	"frame": {"x":744,"y":1762,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/characters_6",
+	"frame": {"x":850,"y":642,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/characters_7",
+	"frame": {"x":956,"y":642,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/characters_8",
+	"frame": {"x":1062,"y":642,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/characters_9",
+	"frame": {"x":1168,"y":642,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/circles_1",
+	"frame": {"x":1274,"y":642,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/circles_2",
+	"frame": {"x":1380,"y":642,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/circles_3",
+	"frame": {"x":1486,"y":642,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/circles_4",
+	"frame": {"x":1592,"y":642,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/circles_5",
+	"frame": {"x":1698,"y":642,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/circles_6",
+	"frame": {"x":1804,"y":642,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/circles_7",
+	"frame": {"x":1910,"y":642,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/circles_8",
+	"frame": {"x":850,"y":802,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/circles_9",
+	"frame": {"x":850,"y":962,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/dragon_green",
+	"frame": {"x":850,"y":1122,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/dragon_red",
+	"frame": {"x":850,"y":1282,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/dragon_white",
+	"frame": {"x":850,"y":1442,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/flowers_bamboo",
+	"frame": {"x":850,"y":1602,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/flowers_chrysanthemum",
+	"frame": {"x":850,"y":1762,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/flowers_orchid",
+	"frame": {"x":956,"y":802,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/flowers_plum",
+	"frame": {"x":956,"y":962,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/seasons_autumn",
+	"frame": {"x":956,"y":1122,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/seasons_spring",
+	"frame": {"x":956,"y":1282,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/seasons_summer",
+	"frame": {"x":956,"y":1442,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/seasons_winter",
+	"frame": {"x":956,"y":1602,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/winds_east",
+	"frame": {"x":956,"y":1762,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/winds_north",
+	"frame": {"x":1062,"y":802,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/winds_south",
+	"frame": {"x":1168,"y":802,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/4/winds_west",
+	"frame": {"x":1274,"y":802,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/bamboo_1",
+	"frame": {"x":1380,"y":802,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/bamboo_2",
+	"frame": {"x":1486,"y":802,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/bamboo_3",
+	"frame": {"x":1592,"y":802,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/bamboo_4",
+	"frame": {"x":1698,"y":802,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/bamboo_5",
+	"frame": {"x":1804,"y":802,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/bamboo_6",
+	"frame": {"x":1910,"y":802,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/bamboo_7",
+	"frame": {"x":1062,"y":962,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/bamboo_8",
+	"frame": {"x":1062,"y":1122,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/bamboo_9",
+	"frame": {"x":1062,"y":1282,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/characters_1",
+	"frame": {"x":1062,"y":1442,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/characters_2",
+	"frame": {"x":1062,"y":1602,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/characters_3",
+	"frame": {"x":1062,"y":1762,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/characters_4",
+	"frame": {"x":1168,"y":962,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/characters_5",
+	"frame": {"x":1274,"y":962,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/characters_6",
+	"frame": {"x":1380,"y":962,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/characters_7",
+	"frame": {"x":1486,"y":962,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/characters_8",
+	"frame": {"x":1592,"y":962,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/characters_9",
+	"frame": {"x":1698,"y":962,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/circles_1",
+	"frame": {"x":1804,"y":962,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/circles_2",
+	"frame": {"x":1910,"y":962,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/circles_3",
+	"frame": {"x":1168,"y":1122,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/circles_4",
+	"frame": {"x":1168,"y":1282,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/circles_5",
+	"frame": {"x":1168,"y":1442,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/circles_6",
+	"frame": {"x":1168,"y":1602,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/circles_7",
+	"frame": {"x":1168,"y":1762,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/circles_8",
+	"frame": {"x":1274,"y":1122,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/circles_9",
+	"frame": {"x":1274,"y":1282,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/dragon_green",
+	"frame": {"x":1274,"y":1442,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/dragon_red",
+	"frame": {"x":1274,"y":1602,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/dragon_white",
+	"frame": {"x":1274,"y":1762,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/flowers_bamboo",
+	"frame": {"x":1380,"y":1122,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/flowers_chrysanthemum",
+	"frame": {"x":1486,"y":1122,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/flowers_orchid",
+	"frame": {"x":1592,"y":1122,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/flowers_plum",
+	"frame": {"x":1698,"y":1122,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/seasons_autumn",
+	"frame": {"x":1804,"y":1122,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/seasons_spring",
+	"frame": {"x":1910,"y":1122,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/seasons_summer",
+	"frame": {"x":1380,"y":1282,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/seasons_winter",
+	"frame": {"x":1380,"y":1442,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/winds_east",
+	"frame": {"x":1380,"y":1602,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/winds_north",
+	"frame": {"x":1380,"y":1762,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/winds_south",
+	"frame": {"x":1486,"y":1282,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/5/winds_west",
+	"frame": {"x":1592,"y":1282,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/anim/mahjong_brick_00000",
+	"frame": {"x":1698,"y":1282,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/anim/mahjong_brick_00001",
+	"frame": {"x":1804,"y":1282,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/anim/mahjong_brick_00002",
+	"frame": {"x":1910,"y":1282,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/anim/mahjong_brick_00003",
+	"frame": {"x":1486,"y":1442,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/anim/mahjong_brick_00004",
+	"frame": {"x":1486,"y":1602,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/anim/mahjong_brick_00005",
+	"frame": {"x":1486,"y":1762,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/anim/mahjong_brick_00006",
+	"frame": {"x":1592,"y":1442,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/anim/mahjong_brick_00007",
+	"frame": {"x":1592,"y":1602,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/anim/mahjong_brick_00008",
+	"frame": {"x":1592,"y":1762,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/anim/mahjong_brick_00009",
+	"frame": {"x":1698,"y":1442,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/anim/mahjong_brick_00010",
+	"frame": {"x":1804,"y":1442,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/anim/mahjong_brick_00011",
+	"frame": {"x":1910,"y":1442,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/anim/mahjong_brick_00012",
+	"frame": {"x":1698,"y":1602,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/anim/mahjong_brick_00013",
+	"frame": {"x":1698,"y":1762,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/anim/mahjong_brick_00014",
+	"frame": {"x":1698,"y":1282,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/mahjong_brick_1",
+	"frame": {"x":1804,"y":1602,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/mahjong_brick_2",
+	"frame": {"x":1804,"y":1762,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/mahjong_brick_3",
+	"frame": {"x":1910,"y":1602,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+},
+{
+	"filename": "game/mahjong_brick_frame",
+	"frame": {"x":1910,"y":1762,"w":104,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":158},
+	"sourceSize": {"w":104,"h":158}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "game.png",
+	"format": "RGBA8888",
+	"size": {"w":2016,"h":1922},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:099430410ec6735d2e1dd43b369e846c:3ed71c6fa293233bfe45535d2cba6186:fc2835210f98bae8e8c1b7f0a84c9321$"
+}
+}

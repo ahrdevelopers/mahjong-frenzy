@@ -1,0 +1,26 @@
+{
+    "currencyIconPath": "/PATH/TO/ICON",
+    "tiers" : {
+        "tier-x": 1,
+        "tier-1": 10,
+        "tier-2": 15,
+        "tier-3": 25,
+        "tier-4": 40,
+        "tier-5": 50,
+        "tier-6": 70,
+        "tier-7": 100,
+        "tier-8": 125,
+        "tier-9": 150,
+        "tier-10": 300,
+        "tier-percent-1": "25%",
+        "tier-percent-2": "50%",
+        "tier-percent-3": "75%",
+        "tier-percent-4": "100%",
+        "tier-range-1": "[10,100]"
+    },
+    "names" : {
+        "one" : "money",
+        "few" : "money",
+        "many" : "money"
+    }
+}

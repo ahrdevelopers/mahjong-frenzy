@@ -1,0 +1,36 @@
+{"frames": [
+
+{
+	"filename": "preloader/atas",
+	"frame": {"x":2,"y":2,"w":800,"h":689},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":800,"h":689},
+	"sourceSize": {"w":800,"h":689}
+},
+{
+	"filename": "preloader/bawah",
+	"frame": {"x":804,"y":2,"w":800,"h":668},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":800,"h":668},
+	"sourceSize": {"w":800,"h":668}
+},
+{
+	"filename": "preloader/title",
+	"frame": {"x":804,"y":672,"w":598,"h":205},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":598,"h":205},
+	"sourceSize": {"w":598,"h":205}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "preloader.png",
+	"format": "RGBA8888",
+	"size": {"w":1606,"h":879},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:7fabc5e234283a8626768fa87fbee0bf:be300f90a51785f8d5f76970f5de22ab:b6cdaa10a06bef6f46bf15cd0aaf732b$"
+}
+}

@@ -1,0 +1,1 @@
+SoundData={atlasKey:"global",soundOn:"global/sound-btn",soundOff:"global/soundoff-btn",bgmVolume:.8,sfxVolume:1,mobileSFX:!0,bgm:["bgm"],sfx:["click","finish","pick","match","disabled"],init:function(){}};

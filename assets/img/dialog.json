@@ -1,0 +1,108 @@
+{"frames": [
+
+{
+	"filename": "dialog/button_close",
+	"frame": {"x":1041,"y":1422,"w":157,"h":157},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":157,"h":157},
+	"sourceSize": {"w":157,"h":157}
+},
+{
+	"filename": "dialog/dialog_booster",
+	"frame": {"x":589,"y":780,"w":587,"h":640},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":587,"h":640},
+	"sourceSize": {"w":587,"h":640}
+},
+{
+	"filename": "dialog/dialog_gift",
+	"frame": {"x":2,"y":1376,"w":579,"h":495},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":1,"w":579,"h":495},
+	"sourceSize": {"w":579,"h":496}
+},
+{
+	"filename": "dialog/dialog_result",
+	"frame": {"x":589,"y":2,"w":545,"h":776},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":545,"h":776},
+	"sourceSize": {"w":545,"h":776}
+},
+{
+	"filename": "dialog/dialog_shop",
+	"frame": {"x":2,"y":878,"w":579,"h":496},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":579,"h":496},
+	"sourceSize": {"w":579,"h":496}
+},
+{
+	"filename": "dialog/dialog_wheel",
+	"frame": {"x":2,"y":2,"w":585,"h":874},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":585,"h":874},
+	"sourceSize": {"w":585,"h":874}
+},
+{
+	"filename": "dialog/popup_frame",
+	"frame": {"x":1041,"y":1581,"w":126,"h":126},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":126,"h":126},
+	"sourceSize": {"w":126,"h":126}
+},
+{
+	"filename": "dialog/result_inner",
+	"frame": {"x":583,"y":1422,"w":456,"h":505},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":456,"h":505},
+	"sourceSize": {"w":456,"h":505}
+},
+{
+	"filename": "dialog/shop_end_tail",
+	"frame": {"x":2,"y":1980,"w":579,"h":38},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":579,"h":38},
+	"sourceSize": {"w":579,"h":38}
+},
+{
+	"filename": "dialog/shop_header",
+	"frame": {"x":2,"y":1873,"w":579,"h":105},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":579,"h":105},
+	"sourceSize": {"w":579,"h":105}
+},
+{
+	"filename": "dialog/shop_tab_off",
+	"frame": {"x":583,"y":1929,"w":261,"h":79},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":261,"h":79},
+	"sourceSize": {"w":261,"h":79}
+},
+{
+	"filename": "dialog/shop_tab_on",
+	"frame": {"x":846,"y":1929,"w":261,"h":79},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":261,"h":79},
+	"sourceSize": {"w":261,"h":79}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "dialog.png",
+	"format": "RGBA8888",
+	"size": {"w":1200,"h":2020},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:462be5cfa49edf5948b60f66a703150e:8ee5ca4a75abfe25c4be948e1c01941e:329b34835539abbbce6727e4ce86c85e$"
+}
+}

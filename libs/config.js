@@ -1,0 +1,1 @@
+game_config={lang:"en",debug:!1,font1:"Baloo Bhaina",font2:"Alegreya Sans"};
